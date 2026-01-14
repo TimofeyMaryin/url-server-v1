@@ -1,0 +1,16 @@
+{
+  "name": "linkserver",
+  "version": "1.0.0",
+  "description": "Simple server for managing links dynamically",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["server", "links", "api"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
